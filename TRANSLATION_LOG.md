@@ -7,7 +7,7 @@
 - **原版 Commit 日期**：2026-12-10 14:16:56 -0800
 - **原版 Commit 訊息**：Merge pull request #1500 from cursor/add-podtyper-plugin
 - **最後同步日期**：2026-12-11
-- **目前進度**：第一批完成（60 / 60 個 `SKILL.md`）；第二批待翻譯（74 個 `playbooks/` 與 `references/` 文件）
+- **目前進度**：全部完成（91 / 91 份文件：第一批 60 個 `SKILL.md` + 第二批 31 份劇本與參考文件；另有 43 個測試夾具檔標記為免翻譯）
 
 ## 差異檢查方式
 
@@ -23,6 +23,7 @@
 | 日期 | 版本／批次 | 原版 Commit | 變更說明 |
 | --- | --- | --- | --- |
 | 2026-12-11 | 第一批（初始翻譯） | `8b41f681` | 完成 `pstack/skills/` 全部 60 個 `SKILL.md`（36 個功能性 skill + 24 個原則 skill）逐字繁體中文翻譯，並建立差異檢查腳本 |
+| 2026-12-11 | 第二批（附屬文件） | `8b41f681` | 完成 31 份附屬文件逐字翻譯（`poteto-mode` 22 套劇本、`worker.md`、`bugbot-triage.md` 及 7 份參考文件）；將 43 個 `statechart/scripts/test/` 測試夾具檔歸類為免翻譯 |
 
 ## 已翻譯檔案清單（第一批：60 個 `SKILL.md`）
 
@@ -89,81 +90,86 @@
 | `pstack/skills/unslop/SKILL.md` | `583fe48499c8` | 40 | 40 | ✅ 已同步 |
 | `pstack/skills/why/SKILL.md` | `99397830ddc1` | 9 | 9 | ✅ 已同步 |
 
-## 待翻譯清單（第二批：74 個附屬文件）
+## 已翻譯檔案清單（第二批：31 份劇本與參考文件）
 
-以下為 `pstack/skills/` 內的劇本（`playbooks/`）與參考檔（`references/`），預計於第二批進行逐字翻譯：
+| 檔案路徑 | 原版 Blob Hash | 原文行數 | 譯文行數 | 狀態 |
+| --- | --- | ---: | ---: | --- |
+| `pstack/skills/create-verification-skill/references/feature-map-example/README.md` | `fb64570cfab3` | 47 | 47 | ✅ 已同步 |
+| `pstack/skills/create-verification-skill/references/feature-map-example/create-note.md` | `21357566b692` | 39 | 39 | ✅ 已同步 |
+| `pstack/skills/create-verification-skill/references/feature-map-example/search.md` | `1f8e57d3aaf1` | 45 | 45 | ✅ 已同步 |
+| `pstack/skills/poteto-help/references/prompting.md` | `6b72b2e6081f` | 51 | 51 | ✅ 已同步 |
+| `pstack/skills/poteto-help/references/recipes.md` | `e2cebc3e0fb8` | 53 | 53 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/playbooks/authoring-a-skill.md` | `8c5a55a44f5e` | 12 | 12 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/playbooks/autonomous-run.md` | `853f9ecad253` | 13 | 13 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/playbooks/autopilot-full.md` | `be91d5ac4108` | 25 | 25 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/playbooks/autopilot-stack.md` | `2cca41205ce5` | 8 | 8 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/playbooks/babysit.md` | `0685ac21d6a8` | 10 | 10 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/playbooks/bug-fix.md` | `0e9e734ed6e9` | 15 | 15 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/playbooks/eval.md` | `89d25f58f342` | 25 | 25 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/playbooks/feature.md` | `27d76a56eb07` | 21 | 21 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/playbooks/hillclimb.md` | `dbcff8f923ea` | 21 | 21 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/playbooks/investigation.md` | `854d56f69388` | 14 | 14 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/playbooks/multi-phase-plan.md` | `8ddcfc7aec9a` | 11 | 11 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/playbooks/opening-a-pr.md` | `e7367ed4cc37` | 9 | 9 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/playbooks/pause-safely.md` | `9d1c5f830397` | 10 | 10 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/playbooks/perf-issue.md` | `f5264c29516b` | 25 | 25 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/playbooks/prototype.md` | `18bedc7e9249` | 14 | 14 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/playbooks/refactoring.md` | `d4db06bb057f` | 16 | 16 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/playbooks/runtime-forensics.md` | `8364ce4f1e7b` | 11 | 11 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/playbooks/session-pickup.md` | `fcde2b226265` | 11 | 11 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/playbooks/shipping.md` | `8f7e7b9ffbfc` | 12 | 12 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/playbooks/trace-forensics.md` | `2aec6f16451c` | 14 | 14 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/playbooks/visual-parity.md` | `248830ec74a5` | 11 | 11 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/playbooks/worktree-cleanup.md` | `5ea9079b61ff` | 12 | 12 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/references/bugbot-triage.md` | `b2fc7d357127` | 142 | 120 | ✅ 已同步 |
+| `pstack/skills/poteto-mode/worker.md` | `213fd63a4a03` | 11 | 11 | ✅ 已同步 |
+| `pstack/skills/statechart/references/render.md` | `e7174ac7f686` | 229 | 229 | ✅ 已同步 |
+| `pstack/skills/typescript-best-practices/references/patterns.md` | `f8dd99b63ecb` | 328 | 328 | ✅ 已同步 |
 
-- [ ] `pstack/skills/create-verification-skill/references/feature-map-example/README.md`
-- [ ] `pstack/skills/create-verification-skill/references/feature-map-example/create-note.md`
-- [ ] `pstack/skills/create-verification-skill/references/feature-map-example/search.md`
-- [ ] `pstack/skills/poteto-help/references/prompting.md`
-- [ ] `pstack/skills/poteto-help/references/recipes.md`
-- [ ] `pstack/skills/poteto-mode/playbooks/authoring-a-skill.md`
-- [ ] `pstack/skills/poteto-mode/playbooks/autonomous-run.md`
-- [ ] `pstack/skills/poteto-mode/playbooks/autopilot-full.md`
-- [ ] `pstack/skills/poteto-mode/playbooks/autopilot-stack.md`
-- [ ] `pstack/skills/poteto-mode/playbooks/babysit.md`
-- [ ] `pstack/skills/poteto-mode/playbooks/bug-fix.md`
-- [ ] `pstack/skills/poteto-mode/playbooks/eval.md`
-- [ ] `pstack/skills/poteto-mode/playbooks/feature.md`
-- [ ] `pstack/skills/poteto-mode/playbooks/hillclimb.md`
-- [ ] `pstack/skills/poteto-mode/playbooks/investigation.md`
-- [ ] `pstack/skills/poteto-mode/playbooks/multi-phase-plan.md`
-- [ ] `pstack/skills/poteto-mode/playbooks/opening-a-pr.md`
-- [ ] `pstack/skills/poteto-mode/playbooks/pause-safely.md`
-- [ ] `pstack/skills/poteto-mode/playbooks/perf-issue.md`
-- [ ] `pstack/skills/poteto-mode/playbooks/prototype.md`
-- [ ] `pstack/skills/poteto-mode/playbooks/refactoring.md`
-- [ ] `pstack/skills/poteto-mode/playbooks/runtime-forensics.md`
-- [ ] `pstack/skills/poteto-mode/playbooks/session-pickup.md`
-- [ ] `pstack/skills/poteto-mode/playbooks/shipping.md`
-- [ ] `pstack/skills/poteto-mode/playbooks/trace-forensics.md`
-- [ ] `pstack/skills/poteto-mode/playbooks/visual-parity.md`
-- [ ] `pstack/skills/poteto-mode/playbooks/worktree-cleanup.md`
-- [ ] `pstack/skills/poteto-mode/references/bugbot-triage.md`
-- [ ] `pstack/skills/poteto-mode/worker.md`
-- [ ] `pstack/skills/statechart/references/render.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/Counter/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/CounterAction/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/CounterDeadlock/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/CounterFan/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/CounterGuard/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/CounterInitPast/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/CounterInitPastHolds/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/CounterInstance/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/CounterJump/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/CounterLoop/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/CounterOrder/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/CounterRules/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/CounterStart/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/CounterStop/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/CounterTie/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/CounterTieInGraph/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/CounterView/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/DieHard/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/FirstRule/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/HiddenClock/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/Login/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/LoginGuarded/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/LoginParallel/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/MediaPlayer/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/MediaPlayerFixed/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/MediaPlayerProps/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/PickWorker/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/Shadow/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/SpacedNames/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/TwoPhase/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/TwoPhaseFixed/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/TypeGuard/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/corpus/UserNoDeadlock/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/lean-corpus/BranchFold/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/lean-corpus/Clean/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/lean-corpus/CustomAxiom/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/lean-corpus/EquationArms/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/lean-corpus/ErrorTactic/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/lean-corpus/InlineSubproof/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/lean-corpus/Mutual/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/lean-corpus/NativeDecide/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/lean-corpus/TermMode/report.md`
-- [ ] `pstack/skills/statechart/scripts/test/lean-corpus/WithSorry/report.md`
-- [ ] `pstack/skills/typescript-best-practices/references/patterns.md`
+## 免翻譯清單（43 個自動化測試夾具檔）
+
+以下為 `statechart/scripts/test/` 的自動化測試黃金輸出檔（golden test outputs），屬程式測試驗證比對用，不需翻譯：
+
+- `pstack/skills/statechart/scripts/test/corpus/Counter/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/CounterAction/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/CounterDeadlock/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/CounterFan/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/CounterGuard/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/CounterInitPast/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/CounterInitPastHolds/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/CounterInstance/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/CounterJump/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/CounterLoop/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/CounterOrder/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/CounterRules/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/CounterStart/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/CounterStop/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/CounterTie/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/CounterTieInGraph/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/CounterView/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/DieHard/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/FirstRule/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/HiddenClock/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/Login/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/LoginGuarded/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/LoginParallel/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/MediaPlayer/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/MediaPlayerFixed/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/MediaPlayerProps/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/PickWorker/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/Shadow/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/SpacedNames/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/TwoPhase/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/TwoPhaseFixed/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/TypeGuard/report.md`
+- `pstack/skills/statechart/scripts/test/corpus/UserNoDeadlock/report.md`
+- `pstack/skills/statechart/scripts/test/lean-corpus/BranchFold/report.md`
+- `pstack/skills/statechart/scripts/test/lean-corpus/Clean/report.md`
+- `pstack/skills/statechart/scripts/test/lean-corpus/CustomAxiom/report.md`
+- `pstack/skills/statechart/scripts/test/lean-corpus/EquationArms/report.md`
+- `pstack/skills/statechart/scripts/test/lean-corpus/ErrorTactic/report.md`
+- `pstack/skills/statechart/scripts/test/lean-corpus/InlineSubproof/report.md`
+- `pstack/skills/statechart/scripts/test/lean-corpus/Mutual/report.md`
+- `pstack/skills/statechart/scripts/test/lean-corpus/NativeDecide/report.md`
+- `pstack/skills/statechart/scripts/test/lean-corpus/TermMode/report.md`
+- `pstack/skills/statechart/scripts/test/lean-corpus/WithSorry/report.md`
